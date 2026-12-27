@@ -1,6 +1,42 @@
 {
  "version": 1,
- "uploads": [],
+ "uploads": [
+  {
+   "upload_id": "u20261227-193338-012bc3",
+   "file_name": "Rapport-global-FAKE-2025.xlsx",
+   "sha256": "8e498bead60e2009fd5026ca29ca77033da23fe54f69a366eda28699028102c2",
+   "uploaded_at": "2026-12-27T19:33:38Z",
+   "template": {
+    "id": "rapport_global",
+    "version": 1
+   },
+   "source": "rapport_global",
+   "year": 2025,
+   "year_entered": false,
+   "tournament": null,
+   "tournament_date": null,
+   "edition_label": null,
+   "rows": 110,
+   "sheets": [],
+   "quality": [],
+   "accepted_quality": [],
+   "name_rule": "normalise_v2",
+   "key_check": "6c2c5db71915",
+   "format": "laplumedor-upload-v1",
+   "status": "active",
+   "uploaded_by": "live-check",
+   "received_at": "2026-12-27T19:33:43Z",
+   "blob_sha": "24385835d902d1c798d80de63264fa332ba9c161",
+   "bytes": 13267,
+   "history": [
+    {
+     "action": "upload",
+     "at": "2026-12-27T19:33:43Z",
+     "by": "live-check"
+    }
+   ]
+  }
+ ],
  "passphrase_set": {
   "at": "2026-12-27T19:33:36Z",
   "by": "live-check"
