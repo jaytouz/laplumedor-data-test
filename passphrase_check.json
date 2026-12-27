@@ -1,0 +1,7 @@
+{
+ "version": 1,
+ "kdf": "PBKDF2-HMAC-SHA256",
+ "iterations": 600000,
+ "salt": "41779b2242ebf924273663deb49672ef",
+ "check": "6c2c5db7191556ea1c16238c580f486819cdc99f13c63cf2c3a8a896db19ea07"
+}
