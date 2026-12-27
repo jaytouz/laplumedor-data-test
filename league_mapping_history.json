@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "saves": [
+  {
+   "version": 1,
+   "at": "2026-12-27T21:58:54Z",
+   "by": "tousijer@gmail.com",
+   "summary": [
+    "“Ligue compétitive du jeudi”: own name → Ligues adultes",
+    "“Ligue récréative du lundi”: own name → Ligues adultes"
+   ],
+   "mapping": {
+    "programs": {
+     "Ligues adultes": {
+      "activities": [
+       "Ligue compétitive du jeudi",
+       "Ligue récréative du lundi"
+      ]
+     }
+    },
+    "exclude": []
+   }
+  }
+ ]
+}
