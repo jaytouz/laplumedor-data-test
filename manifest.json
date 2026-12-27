@@ -50,6 +50,84 @@
      "by": "live-check"
     }
    ]
+  },
+  {
+   "upload_id": "u20261227-194111-f86abe",
+   "file_name": "Entries-FAKE-La-Classique-Hivernale-2025.xlsx",
+   "sha256": "33b2821900ee5da7f51469a3ab9226023090b59d21cb94a09e83401d70c3ba87",
+   "uploaded_at": "2026-12-27T19:41:11Z",
+   "template": {
+    "id": "tournament",
+    "version": 1
+   },
+   "source": "tournament",
+   "year": 2025,
+   "year_entered": false,
+   "tournament": "La Classique Hivernale 2025",
+   "tournament_date": null,
+   "edition_label": null,
+   "rows": 44,
+   "sheets": [
+    {
+     "name": "Simple masculin U13 - Main Draw",
+     "status": "read",
+     "rows": 10
+    },
+    {
+     "name": "Simple féminin U15 - Main Draw",
+     "status": "read",
+     "rows": 10
+    },
+    {
+     "name": "Double mixte Argent - Tableau p",
+     "status": "read",
+     "rows": 12
+    },
+    {
+     "name": "DM Or - Tableau principal",
+     "status": "read",
+     "rows": 12
+    }
+   ],
+   "quality": [
+    {
+     "field": "club",
+     "n": 44,
+     "blank": 0,
+     "unusable": 0,
+     "filled": 44
+    },
+    {
+     "field": "dob",
+     "n": 44,
+     "blank": 0,
+     "unusable": 0,
+     "filled": 44
+    },
+    {
+     "field": "sex",
+     "n": 44,
+     "blank": 0,
+     "unusable": 0,
+     "filled": 44
+    }
+   ],
+   "accepted_quality": [],
+   "name_rule": "normalise_v2",
+   "key_check": "6c2c5db71915",
+   "format": "laplumedor-upload-v1",
+   "status": "active",
+   "uploaded_by": "tousijer@gmail.com",
+   "received_at": "2026-12-27T19:41:15Z",
+   "blob_sha": "0467cce2a4894e35079c7f93f95bcc155ee512f1",
+   "bytes": 6716,
+   "history": [
+    {
+     "action": "upload",
+     "at": "2026-12-27T19:41:15Z",
+     "by": "tousijer@gmail.com"
+    }
+   ]
   }
  ],
  "passphrase_set": {
