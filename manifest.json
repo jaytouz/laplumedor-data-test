@@ -23,7 +23,7 @@
    "name_rule": "normalise_v2",
    "key_check": "6c2c5db71915",
    "format": "laplumedor-upload-v1",
-   "status": "active",
+   "status": "deleted",
    "uploaded_by": "live-check",
    "received_at": "2026-12-27T19:33:43Z",
    "blob_sha": "24385835d902d1c798d80de63264fa332ba9c161",
@@ -32,6 +32,11 @@
     {
      "action": "upload",
      "at": "2026-12-27T19:33:43Z",
+     "by": "live-check"
+    },
+    {
+     "action": "delete",
+     "at": "2026-12-27T19:33:49Z",
      "by": "live-check"
     }
    ]
