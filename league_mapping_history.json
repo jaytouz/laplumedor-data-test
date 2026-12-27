@@ -20,6 +20,20 @@
     },
     "exclude": []
    }
+  },
+  {
+   "version": 2,
+   "at": "2026-12-27T21:59:41Z",
+   "by": "tousijer@gmail.com",
+   "summary": [
+    "“Ligue compétitive du jeudi”: Ligues adultes → own name",
+    "“Ligue récréative du lundi”: Ligues adultes → own name"
+   ],
+   "mapping": {
+    "programs": {},
+    "exclude": []
+   },
+   "restored_from": 0
   }
  ]
 }

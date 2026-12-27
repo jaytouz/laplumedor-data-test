@@ -1,11 +1,4 @@
 {
- "programs": {
-  "Ligues adultes": {
-   "activities": [
-    "Ligue compétitive du jeudi",
-    "Ligue récréative du lundi"
-   ]
-  }
- },
+ "programs": {},
  "exclude": []
 }
